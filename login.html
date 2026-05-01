@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Dental Clinic</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("dental.jpg") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.login-box{
+width:380px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+color:white;
+animation:fadeUp .8s ease;
+}
+
+.logo{
+font-size:55px;
+color:#0d6efd;
+margin-bottom:10px;
+}
+
+.login-box h3{
+font-weight:bold;
+margin-bottom:8px;
+}
+
+.login-box p{
+color:#ddd;
+font-size:14px;
+margin-bottom:25px;
+}
+
+.input-group-text{
+background:#0d6efd;
+color:white;
+border:none;
+}
+
+.form-control{
+border:none;
+padding:12px;
+}
+
+.form-control:focus{
+box-shadow:none;
+border:1px solid #0d6efd;
+}
+
+.btn-login{
+padding:12px;
+font-weight:bold;
+border-radius:8px;
+transition:.3s;
+}
+
+.btn-login:hover{
+transform:translateY(-2px);
+}
+
+.extra-links{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+font-size:14px;
+}
+
+.extra-links a{
+color:white;
+text-decoration:none;
+}
+
+.extra-links a:hover{
+text-decoration:underline;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box text-center">
+
+<div class="logo">
+<i class="fa-solid fa-tooth"></i>
+</div>
+
+<h3>Welcome Back</h3>
+<p>Login to Dental Clinic System</p>
+
+<form id="loginForm">
+
+<div class="input-group mb-3">
+<span class="input-group-text">
+<i class="fa-solid fa-envelope"></i>
+</span>
+<input type="email" class="form-control" placeholder="Email" required>
+</div>
+
+<div class="input-group mb-3">
+<span class="input-group-text">
+<i class="fa-solid fa-lock"></i>
+</span>
+<input type="password" class="form-control" placeholder="Password" required>
+</div>
+
+<button type="submit" class="btn btn-primary w-100 btn-login">
+Login
+</button>
+
+</form>
+
+<div class="extra-links">
+<a href="#">Forgot Password?</a>
+<a href="#">Help</a>
+</div>
+
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit",function(e){
+e.preventDefault();
+window.location.href="index.html";
+});
+</script>
+
+</body>
+</html>
